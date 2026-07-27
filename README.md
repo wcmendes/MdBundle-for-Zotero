@@ -5,6 +5,7 @@ Bundle, analyze & export your PDF/MD attachments from Zotero
 ![Zotero](https://img.shields.io/badge/Zotero-7%20%7C%208%20%7C%209-CC2936)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+![GitHub Downloads](https://img.shields.io/github/downloads/wcmendes/MdBundle-for-Zotero/total?label=downloads&color=green)
 
 English | [Português](#português)
 
